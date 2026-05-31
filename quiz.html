@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Какая у тебя душа?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <img src="header.jpg" class="logo-box">
+        <nav class="nav">
+            <a href="index.html" class="link">Главная</a>
+            <a href="characters.html" class="link">Персонажи</a>
+            <a href="quiz.html" class="link link1">Определи душу</a>
+        </nav>
+    </header>
+    <main class="main">
+        <h1 class="pixel">Анкета человека</h1>
+        
+        <form class="form" action="#" method="POST">
+            <div class="group">
+                <label for="username">Как тебя зовут, человек?</label>
+                <input type="text" id="username" name="username" placeholder="Введите имя..." required>
+            </div>
+
+            <div class="group">
+                <label for="action">Твое действие при встрече с монстром:</label>
+                <select id="action" name="action">
+                    <option value="spare">Пощадить (MERCY)</option>
+                    <option value="fight">Атаковать (FIGHT)</option>
+                    <option value="act">Поговорить (ACT)</option>
+                    <option value="flee">Использовать предмет(чтобы вылечить себя) (ITEM)</option>
+                </select>
+            </div>
+
+            <div class="group">
+                <label for="soul">Какая душа тебе ближе всего?</label>
+                <select id="soul" name="soul">
+                    <option value="red">Решительность (Красная)</option>
+                    <option value="cyan">Терпение (Голубая)</option>
+                    <option value="orange">Храбрость (Оранжевая)</option>
+                    <option value="purple">Настойчивость (Фиолетовая)</option>
+                    <option value="yellow">Справедливость (Желтая)</option>
+                    <option value="green">Доброта (Зеленая)</option>
+                    <option value="blue">Честность (Синяя)</option>
+                </select>
+            </div>
+
+<div class="warning">Ваше решение будет иметь последствия.</div>
+
+            <button type="submit" class="button"><a href="404.html">Отправить ответы</a></button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>2026 Undertale Fan Project by Shavyrina.  Сохраняйте решимость!</p>
+    </footer>
+</body>
+</html>

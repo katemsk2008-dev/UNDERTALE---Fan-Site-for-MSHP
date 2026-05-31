@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 950px;
+}
+
+.header {
+    border-bottom: 4px solid white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+    border: 2px solid transparent;
+    transition: transform 0.1s;
+}
+
+.link:hover {
+    color: yellow;
+    border-color: white;
+    transform: scale(1.1);
+}
+
+
+.link1 {
+    border-color: yellow;
+    color: yellow;
+}
+
+.main {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.pixel {
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.section {
+    border: 4px solid white;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.heart {
+    margin-top: 20px;
+}
+
+.heart1 {
+    display: inline-block;
+    width: 10%;
+    transform: scale(1);
+    transition: transform 0.3s;
+}
+
+.heart1:hover {
+    transform: scale(1.3);
+}
+
+.features {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    border: 4px solid white;
+    padding: 20px;
+}
+
+.card h3 {
+    color: yellow;
+    margin-bottom: 10px;
+}
+
+.char {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 10px;
+}
+
+.charcard {
+    display: flex;
+    flex-direction: row;
+    border: 4px solid white;
+    background-color: black;
+    padding: 25px;
+    align-items: center;
+    gap: 30px;
+    transition: transform 0.2s, border-color 0.2s ;
+}
+.charcard:hover {
+    transform: scale(1.02);
+    border-color: yellow;
+}
+.charimg {
+    width: 150px;
+    height: auto; 
+    border: 3px dashed white;
+    padding: 8px;
+    background-color: #111111;
+    transition: transform 0.2s;
+}
+.charcard:hover img {
+    border-color: yellow;
+    transform: scale(1.1);
+}
+.charinfo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 10px;
+}
+.charinfo h2 {
+    color: white;
+    font-size: 1.6rem;
+    transition: color 0.2s;
+}
+.charcard:hover .charinfo h2 {
+    color:yellow;
+}
+.charinfo p {
+    color:gray;
+    font-size:1.05rem;
+    line-height:1.5;
+}
+
+.form {
+    border:4px solid white;
+    padding:30px;
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form label {
+    font-size:1.1rem;
+}
+.form input, .form select {
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.group {
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.warning {
+    text-align:center;
+}
+
+.button {
+    background-color: black;
+    border:4px solid white;
+    color:white;
+    padding:15px;
+    font-family: inherit;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button a {
+    color:white;
+}
+.button:hover a {
+    color:black;
+}
+.button:hover {
+    background-color: white;
+    color: black;
+    transform: translateY(-2px);
+}
+
+.button:active {
+    transform: translateY(1px);
+}
+
+.footer {
+    border-top: 4px solid white;
+    padding:20px;
+    text-align:center;
+    font-size: 0.9rem;
+}
+
+.body-404 {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.error-container {
+    border:4px double white;
+    padding: 50px;
+    max-width:500px;
+    width:90%;
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.error-code {
+    font-size: 5rem;
+    color: red;
+}
+
+.annoyingdog {
+    font-size: 6rem;
+    width: 75%;
+    display:inline-block;
+    transition:transform 0.5s;
+    padding:0px 0px 0px 100px;
+}
+.annoyingdog:hover {
+    transform: scale(1.4);
+}
+
+@media (max-width:1024px) {
+    .features {
+        flex-direction: column;
+    }
+    .header {
+        padding: 15px;
+    }
+    .logo {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .charcard {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .section {
+        padding: 15px;
+    }
+}
